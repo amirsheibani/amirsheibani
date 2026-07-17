@@ -1,0 +1,25 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: unpub-mongodb
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - mongodb-data:/data/db
+
+  unpub:
+    container_name: unpub
+    build: .
+    network_mode: host
+    restart: unless-stopped
+    depends_on:
+      - mongodb
+    environment:
+      DB_URL: mongodb://127.0.0.1:27017/pub
+      WAIT_HOSTS: 127.0.0.1:27017
+    volumes:
+      - unpub-packages:/app
+
+volumes:
+  mongodb-data:
+  unpub-packages:
