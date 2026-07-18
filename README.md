@@ -1,68 +1,52 @@
-# 👋 &nbsp;Hey there! I'm Amir Sheibani 
+# 👋 &nbsp;Hey there! I'm Amir Sheibani
 
 ## 👨🏻‍💻 &nbsp;About Me
 
-&nbsp;Mobile programmer with more than 10 years of professional experience in dynamic and deadline-oriented work environments.\
-In previous roles, me have developed more than 8 Flutter applications & 3 android & 3 iOS applications for enterprise companies.
+Senior Flutter / mobile engineer with **10+ years** building production Android, iOS, and Flutter apps across **banking**, **enterprise ERP**, marketplaces, and fintech.
 
-## Experience
-<p><span style="color: #ffab98"> 2022-September - present</span><span style="color: #8cffe1"> Apollon </span> (England London) Senior Flutter Developer </p>
-<p><span style="color: #ffab98"> 2022-April - 2022-September</span><span style="color: #8cffe1"> Squad Technology, Information and Internet </span> (England London) Senior Flutter Developer </p>
-<p><span style="color: #ffab98"> 2022-July - present</span><span style="color: #ff452c"> Ernyka Holding </span> (Iran Tehran) Senior Flutter Developer </p>
-<p><span style="color: #ffab98"> 2021-April - 2022-April</span><span style="color: #ff452c"> Behpardaz Jahan Company </span> (Iran Tehran) Senior Flutter Developer </p>
-<p><span style="color: #ffab98"> 2016-May - 2021-April</span><span style="color: #0092ff"> Hamgam Pardaz Company </span> (Iran Tehran) Middle & Senior Mobile Developer </p>
-<p><span style="color: #ffab98"> 2014-Sep - 2016-May</span><span style="color: #352dff"> Kumeshian Company </span> (Iran Tehran) Junior & Middle Mobile & MicroController Developer </p>
+Currently focused on **platform & infrastructure**: designing a Flutter base framework and Clean Architecture foundations for an enterprise ERP product. Previously **Flutter Team Lead** for **Hamrah Shahr Plus (Bank Shahr)** — **3.5M+ installs** on Cafe Bazaar.
 
+Open to Senior / Lead Flutter roles in **Finland, Germany, and the Nordics** (remote or relocation).
 
-## 🛠 &nbsp;Some Tools-OS-Framework
-### 📐 &nbsp;Clean architecture
+## 📄 Resume
 
-### 📱 &nbsp;Mobile:
+- **English (EU / international):** [PDF](./resume/Amir_Sheibani_Resume_EU.pdf) · [Markdown](./resume/Amir_Sheibani_Resume.md)
+- **Persian (Iran):** [PDF](./resume/Amir_Sheibani_Resume_IR.pdf) · [Markdown](./resume/Amir_Sheibani_Resume_IR.md)
 
-&nbsp;Bloc and Cubit state management\
-&nbsp;go Router\
-&nbsp;Freezed\
-&nbsp;getIt\
-&nbsp;Hive local database\
-&nbsp;MethodChannel\
-&nbsp;Custom paint\
-&nbsp;Animation\
-&nbsp;Firebase\
-&nbsp;WebSocket\
-&nbsp;Sendbird SDK chat service\
-&nbsp;Retrofit\
-&nbsp;Google Map SDK\
-&nbsp;Google Auth\
-&nbsp;Google StreetView\
-&nbsp;Google Firebase\
-&nbsp;Tensorflow
+## Experience (highlights)
 
-### 🖥 &nbsp;Published app on store:
-&nbsp;Google Play\
-&nbsp;Apple Store
-### 🖥 &nbsp;REST framework:
-&nbsp;Dart Aqueduct\
-&nbsp;Python Django Rest framework\
-### 💾 &nbsp;Database:
-&nbsp;Postgres 13
-### 🕸 &nbsp;Web server:
-&nbsp;nginx\
-&nbsp;Apache\
-&nbsp;Apache Tomcat 
-### 👨🏽‍💻 &nbsp;OS server:
-&nbsp;Ubuntu & CentOS</span>
+| Period | Company | Role |
+| --- | --- | --- |
+| Jan 2026 – Present | Zarpparan Hushmand (Aria Fateh Middle East Holding — Minerva ERP) | Senior Flutter — Platform & Architecture |
+| Feb 2024 – Dec 2025 | CityDI — Hamrah Shahr Plus (Bank Shahr) | Flutter Team Lead |
+| Sep 2023 – Feb 2024 | CityDI | Senior Flutter Developer |
+| Jun 2023 – Mar 2025 | E-Ways *(contract / part-time)* | Senior Flutter Developer |
+| Sep 2022 – Aug 2023 | Apollon (UK, remote) | Senior Flutter Developer |
+| Jul 2022 – Mar 2023 | Ernyka Holding | Senior Flutter Developer |
+| Apr 2022 – Oct 2022 | Squad | Flutter Developer |
+| Apr 2021 – Jul 2022 | Behpardaz Jahan | Lead / Senior Flutter & Frontend |
+| Sep 2017 – Apr 2021 | Hamgam Pardaz | Software Development Supervisor |
+| Jun 2016 – Sep 2017 | Hamgam Pardaz | Mobile Developer (Android / iOS) |
 
-## 💁🏽‍♂️ &nbsp;About me:
+## 🛠 &nbsp;Tools & focus
 
-💡 &nbsp;I like to develop new mobile application.\
-🎓 &nbsp;I'm currently studying master Artifical Intelligence at the Islamic Azad University South Tehran Branch.\
-🌱 &nbsp;I'm on track for learning more about Artificial Intelligence, Mobile app develop.\
-💬 &nbsp;Feel free to reach out to me for pro bono consulting and volunteering, or just for some interesting discussion.\
-✉️ &nbsp;You can shoot me an email at [sheibani.amir@gmail.com]() I'll try to respond as soon as I can.\
-📄 &nbsp;Please have a look at my [Resume](http://144.76.189.77/dl/new_cv_2022_en.pdf) for more details about me. I'm open to feedback and suggestions!
+### Architecture
+Clean Architecture · feature-first modules · platform/framework design · get_it + injectable · Riverpod / Bloc · RFC/ADR
+
+### Mobile
+Flutter (Android / iOS / Web / PWA) · Swift / iOS · Kotlin-Java / Android · MethodChannel · custom UI & animation · Firebase · Dio · go_router
+
+### Delivery
+Fastlane · GitHub Actions · Firebase App Distribution · Sentry · multi-flavor builds
+
+## 👨🏽‍💻 &nbsp;About me
+
+💡 I like building reliable mobile platforms and production apps.\
+🌱 Currently improving English toward B2 while deepening architecture / platform work.\
+✉️ Email: [sheibani.amir@gmail.com](mailto:sheibani.amir@gmail.com)\
+📄 Full details: [English resume](./resume/Amir_Sheibani_Resume_EU.pdf) · [Persian resume](./resume/Amir_Sheibani_Resume_IR.pdf)
 
 ### 🛠 &nbsp;Tech Stack
-
 
 ![Flutter](https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter&logoColor=007ACC)&nbsp;
 ![Dart](https://img.shields.io/badge/-Dart-05122A?style=flat&logo=dart&logoColor=007ACC)&nbsp;
@@ -70,59 +54,24 @@ In previous roles, me have developed more than 8 Flutter applications & 3 androi
 ![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=java&logoColor=FFA518)&nbsp;
 ![Swift](https://img.shields.io/badge/-Swift-05122A?style=flat&logo=swift)&nbsp;
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-
 ![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
 ![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-
-
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-05122A?style=flat&logo=intelliJ-idea&logoColor=f8a55c)&nbsp;
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-05122A?style=flat&logo=android-studio&logoColor=00e07a)&nbsp;
-![PyCharm](https://img.shields.io/badge/-PyCharm-05122A?style=flat&logo=pyCharm&logoColor=edf64f)&nbsp;
-![Xcode](https://img.shields.io/badge/-Xcode-05122A?style=flat&logo=xcode&logoColor=007ACC)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-
-<!-- ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp; -->
-
-
-<!-- ![R (Statistics)](https://img.shields.io/badge/-R-05122A?style=flat&logo=R&logoColor=276DC3)\  -->
-<!-- ![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp; -->
-<!-- ![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp; -->
-
-<!-- ![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp; -->
-<!-- ![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\ -->
-<!-- ![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp; -->
-<!-- ![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp; -->
-
-<!-- ![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)\ -->
-<!-- ![RStudio](https://img.shields.io/badge/-RStudio-05122A?style=flat&logo=rstudio)&nbsp; -->
-<!-- ![Eclipse](https://img.shields.io/badge/-Eclipse-05122A?style=flat&logo=eclipse-ide&logoColor=2C2255)\ -->
-<!-- ![Illustrator](https://img.shields.io/badge/-Illustrator-05122A?style=flat&logo=adobe-illustrator)&nbsp; -->
-<!-- ![Photoshop](https://img.shields.io/badge/-Photoshop-05122A?style=flat&logo=adobe-photoshop)&nbsp; -->
-<!-- ![InDesign](https://img.shields.io/badge/-InDesign-05122A?style=flat&logo=adobe-indesign) -->
 
 ### ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
 <a href="https://github.com/amirsheibani">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=amirsheibani&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=amirsheibani&layout=compact&langs_count=8&theme=algolia"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=amirsheibani&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirsheibani&layout=compact&langs_count=8&theme=algolia"/>
 </a>
 </p>
 
 ### 🤝🏻 &nbsp;Connect with Me
 
 <p align="center">
-<!-- <a href="https://www.adityavsingh.com"><img src="https://img.shields.io/badge/-adityavsingh.com-3423A6?style=flat&logo=Google-Chrome&logoColor=white"/></a> -->
-<a href="https://www.linkedin.com/in/amir- sheibani-53a34954"><img src="https://img.shields.io/badge/-Amir%20Sheibani-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/amir-sheibani-53a34954"><img src="https://img.shields.io/badge/-Amir%20Sheibani-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
 <a href="mailto:sheibani.amir@gmail.com"><img src="https://img.shields.io/badge/-sheibani.amir@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/amir.sheibani"><img src="https://img.shields.io/badge/-@amir.sheibani-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.facebook.com/sheibani.amir"><img src="https://img.shields.io/badge/-amir sheibani-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
 </p>
 
 -----
-Credits: [Amir Sheibani](https://github.com/amirsheibani)
-
-Last Edited on: 12/Dec/2022
+Last updated: Jul 2026
