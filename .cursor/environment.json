@@ -1,0 +1,17 @@
+{
+  "name": "amirsheibani profile README",
+  "install": "python3 -m pip install --user --break-system-packages --no-warn-script-location grip==4.6.2",
+  "terminals": [
+    {
+      "name": "readme-preview",
+      "command": "\"$HOME/.local/bin/grip\" README.md 0.0.0.0:6419 --norefresh",
+      "description": "GitHub-accurate preview of README.md (rendered via GitHub's Markdown API) at http://localhost:6419"
+    }
+  ],
+  "ports": [
+    {
+      "name": "readme-preview",
+      "port": 6419
+    }
+  ]
+}
